@@ -1,0 +1,3 @@
+name = "video-meet-clone"
+main = "worker/index.js"
+compatibility_date = "2023-09-14"
